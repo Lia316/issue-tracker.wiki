@@ -6,3 +6,6 @@
 - [UIRefreshControl](https://scshim.tistory.com/149)
 - [UIActivityIndicatorView](https://eastroot1590.tistory.com/entry/IOS-Training-%EB%81%8C%EC%96%B4%EB%82%B4%EB%A0%A4%EC%84%9C-%EC%83%88%EB%A1%9C%EA%B3%A0%EC%B9%A8-UIActivityIndicatorView)
 - [UIScrollViewDelegate - scrollViewDidEndDragging](https://stackoverflow.com/questions/21670202/pull-down-to-show-view)
+
+#### hexColor convert
+- [hexColor string → UIColor](https://stackoverflow.com/questions/24263007/how-to-use-hex-color-values)
