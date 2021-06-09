@@ -1,2 +1,3 @@
 - [Markdown View ](https://github.com/keitaoouchi/MarkdownView)
 - [Swift Unicode escape sequence concept](https://stackoverflow.com/questions/51538115/how-can-get-unicode-of-an-emoji-in-ios-swift)
+- [UIColor with hex](https://www.hackingwithswift.com/example-code/uicolor/how-to-convert-a-hex-color-to-a-uicolor)
