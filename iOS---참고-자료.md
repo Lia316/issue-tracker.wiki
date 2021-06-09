@@ -1,1 +1,2 @@
 - [Markdown View ](https://github.com/keitaoouchi/MarkdownView)
+- [Swift Unicode escape sequence concept](https://stackoverflow.com/questions/51538115/how-can-get-unicode-of-an-emoji-in-ios-swift)
