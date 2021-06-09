@@ -9,3 +9,6 @@
 
 #### hexColor convert
 - [hexColor string → UIColor](https://stackoverflow.com/questions/24263007/how-to-use-hex-color-values)
+
+#### UILabel text 크기만큼 제약 조건 주기
+- [UILabel - intrinsicContentSize](https://kangraemin.github.io/ios/2021/01/20/iOS-label-width/)
