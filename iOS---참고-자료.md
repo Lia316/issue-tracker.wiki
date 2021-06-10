@@ -12,3 +12,7 @@
 
 #### UILabel text 크기만큼 제약 조건 주기
 - [UILabel - intrinsicContentSize](https://kangraemin.github.io/ios/2021/01/20/iOS-label-width/)
+
+#### Image Upload
+- [Alamofire.upload](https://hyongdoc.tistory.com/365)
+- [Alamofire, URLSession](https://nsios.tistory.com/39)
