@@ -10,6 +10,7 @@
 #### Image Upload
 - [Alamofire.upload](https://hyongdoc.tistory.com/365)
 - [Alamofire, URLSession](https://nsios.tistory.com/39)
+- [Alamofire, multiPart](https://velog.io/@kevinkim2586/iOS-Swift-공부-Alamofire-MultiPart-통신)
 
 ## UI 관련
 #### hexColor convert
