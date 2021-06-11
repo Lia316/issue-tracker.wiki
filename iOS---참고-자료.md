@@ -7,6 +7,11 @@
 - [UIActivityIndicatorView](https://eastroot1590.tistory.com/entry/IOS-Training-%EB%81%8C%EC%96%B4%EB%82%B4%EB%A0%A4%EC%84%9C-%EC%83%88%EB%A1%9C%EA%B3%A0%EC%B9%A8-UIActivityIndicatorView)
 - [UIScrollViewDelegate - scrollViewDidEndDragging](https://stackoverflow.com/questions/21670202/pull-down-to-show-view)
 
+#### Image Upload
+- [Alamofire.upload](https://hyongdoc.tistory.com/365)
+- [Alamofire, URLSession](https://nsios.tistory.com/39)
+
+## UI 관련
 #### hexColor convert
 - [hexColor string → UIColor](https://stackoverflow.com/questions/24263007/how-to-use-hex-color-values)
 - [hexColor != UIColor 이유](https://velog.io/@rollmind/코드탐험기-UIColor-테스트-그리고-어셈블리)
@@ -14,6 +19,6 @@
 #### UILabel text 크기만큼 제약 조건 주기
 - [UILabel - intrinsicContentSize](https://kangraemin.github.io/ios/2021/01/20/iOS-label-width/)
 
-#### Image Upload
-- [Alamofire.upload](https://hyongdoc.tistory.com/365)
-- [Alamofire, URLSession](https://nsios.tistory.com/39)
+#### UI change Animation
+- [UILabel text animation](https://stackoverflow.com/questions/3073520/animate-text-change-in-uilabel)
+- [UIView hidden animation](https://stackoverflow.com/questions/44198487/animating-uiview-ishidden-subviews)
