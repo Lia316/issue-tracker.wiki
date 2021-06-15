@@ -7,10 +7,18 @@
 - [UIActivityIndicatorView](https://eastroot1590.tistory.com/entry/IOS-Training-%EB%81%8C%EC%96%B4%EB%82%B4%EB%A0%A4%EC%84%9C-%EC%83%88%EB%A1%9C%EA%B3%A0%EC%B9%A8-UIActivityIndicatorView)
 - [UIScrollViewDelegate - scrollViewDidEndDragging](https://stackoverflow.com/questions/21670202/pull-down-to-show-view)
 
+## 네트워크 관련
+
 #### Image Upload
 - [Alamofire.upload](https://hyongdoc.tistory.com/365)
 - [Alamofire, URLSession](https://nsios.tistory.com/39)
 - [Alamofire, multiPart](https://velog.io/@kevinkim2586/iOS-Swift-공부-Alamofire-MultiPart-통신)
+
+#### Error Handling
+- [Handling errors in Combine](https://stackoverflow.com/questions/60799509/handling-errors-in-combine-swift-ios)
+
+#### Test Network
+- [Combine Network Test Code](https://harryhan24.github.io/post/2020/02/18/swift-combine-network-test-code-example/#테스트헬퍼-사용하기)
 
 ## UI 관련
 #### hexColor convert
