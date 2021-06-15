@@ -19,7 +19,7 @@
 
 #### Test Network
 - [Combine Network Test Code](https://harryhan24.github.io/post/2020/02/18/swift-combine-network-test-code-example/#테스트헬퍼-사용하기)
-- [UI, Unit, Network Test Tutorial]([https://kka7.tistory.com/68)
+- [UI, Unit, Network Test Tutorial](https://kka7.tistory.com/68)
 
 ## UI 관련
 #### hexColor convert
