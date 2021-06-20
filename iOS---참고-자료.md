@@ -32,3 +32,6 @@
 #### UI change Animation
 - [UILabel text animation](https://stackoverflow.com/questions/3073520/animate-text-change-in-uilabel)
 - [UIView hidden animation](https://stackoverflow.com/questions/44198487/animating-uiview-ishidden-subviews)
+
+#### 하위 셀을 가진 collectionview
+- [(Disclosure) CollectionView](https://swiftsenpai.com/development/collectionview-expandable-list-part1/)
