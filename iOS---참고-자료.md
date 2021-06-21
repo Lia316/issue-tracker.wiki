@@ -35,3 +35,9 @@
 
 #### 하위 셀을 가진 collectionview
 - [(Disclosure) CollectionView](https://swiftsenpai.com/development/collectionview-expandable-list-part1/)
+
+
+## ViewLifeCycle
+
+#### Modal dismiss
+- [Modal의 ViewLifeCycle](https://leefilll.github.io/2020-04-12/swift-modal-in-ios13)
