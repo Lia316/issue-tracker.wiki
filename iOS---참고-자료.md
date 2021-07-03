@@ -37,6 +37,9 @@
 - [(Disclosure) CollectionView](https://swiftsenpai.com/development/collectionview-expandable-list-part1/)
 
 
+#### 탭바
+- [UITabBar clipsToBound](https://stackoverflow.com/questions/49528913/uitabbar-border-and-shadow-issue/54157645)
+
 ## ViewLifeCycle
 
 #### Modal dismiss
